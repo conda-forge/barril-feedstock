@@ -1,5 +1,5 @@
 {% set name = "barril" %}
-{% set version = "2.2.1" %}
+{% set version = "2.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: ee74e1adc927f2ec9b044988292967a09742059197dc705461762a440ca7e3d7
+  sha256: 666e49af86438c7afe1d988f1e88c7203845971dc2473a53256a67622759c4af
 
 build:
   noarch: python
